@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav>
+    <div class="logo">MyPortfolio</div>
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+    <ul id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button id="theme-toggle">🌙</button></li>
+    </ul>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section id="home" class="show">
+    <img src="images/profile.jpg" alt="Profile Picture" class="hero-img">
+    <h1>Hello, I'm <span class="highlight">Cynthia Ketienyei</span></h1>
+    <p>Web Developer | Designer | Creative Thinker</p>
+    <div class="hero-buttons">
+      <a href="cv.html" class="btn">📄 Download CV</a>
+      <a href="hire.html" class="btn btn-alt">💼 Hire Me</a>
+    </div>
+  </section>
+
+  <!-- ====== PROJECTS ====== -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Project One</h3>
+        <p>A responsive website built with HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project-card">
+        <h3>Project Two</h3>
+        <p>A simple web app showcasing my front-end development skills.</p>
+      </div>
+      <div class="project-card">
+        <h3>Project Three</h3>
+        <p>Creative portfolio design with interactive UI elements.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- ====== STICKY CTA BAR ====== -->
+  <div class="cta-bar">
+    <a href="cv.html" class="btn">📄 Download CV</a>
+    <a href="hire.html" class="btn btn-alt">💼 Hire Me</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
